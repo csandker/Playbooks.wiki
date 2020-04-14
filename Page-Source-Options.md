@@ -11,6 +11,9 @@ Raw Github pages are a good place to include as HTTP resource, e.g. [https://raw
 
 Pages added via HTTP can be updated from source. If the server detects a mismatch between your local and the origin's remote version (aka. you changed the page or it got updated on the remote side), you will see a notification and can fetch the updated version from the remote source.
 
+Example:<br>
+![HTTP_Upload_Example](https://github.com/csandker/Playbooks/blob/master/SampleImages/HTTP_Upload_Example.png)
+
 ## File Upload
 Pretty straightforward. Upload a Markdown file from your local system.<br>
 Note **this source type can not be updated** (as the server can't access your local files).
@@ -23,5 +26,12 @@ Application users can add any markdown or text files from these directories to t
 As with the HTTP source, these type pages can be updates (as the server can access them). So once an updated version is detected the application offers the users to update their pages.<br>
 If you have an existing knowledge base this is the best option, as it enables all PlayBooks users to use uptodate versions and keep in sync with the uplink.
 
+Example:<br>
+![From_Server_Example](https://github.com/csandker/Playbooks/blob/master/SampleImages/Server_Upload_Example.png)
+
 ## Text Input
 This can be used to write your own pages from scratch in markdown. By typing your text the application will convert the result to HTML and display it to you in a preview. 
+
+Example:<br>
+![Text_Input_Example](https://github.com/csandker/Playbooks/blob/master/SampleImages/Text_Input_Example.png)
+
