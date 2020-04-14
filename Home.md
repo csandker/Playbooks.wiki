@@ -1,1 +1,1 @@
-Welcome to the Playbooks wiki!
+See Wiki articles for Installation, Setup and Usage
