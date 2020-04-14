@@ -42,6 +42,6 @@ Log in with your newly created admin account and create a new user by clicking o
 Click "Logout" within the Admin area, you will be forwarded to the App Login. Log in with your newly created User.
 
 Create Playbooks and add Pages to your playbooks.<br>
-The different options to add pages are covered here.
+The different options to add pages are covered here: [Page Source Options](https://github.com/csandker/Playbooks/wiki/Page-Source-Options)
 
 
