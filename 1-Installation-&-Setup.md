@@ -1,5 +1,10 @@
 # Installation & Setup
 
+## In Docker Container
+Use the Dockerised Container as described in https://github.com/csandker/Playbooks/tree/master/Docker
+
+## From Scratch
+
 **Step 1: Clone the repo**<br>
 ```bash
 $:> git clone git@github.com:csandker/Playbooks.git
